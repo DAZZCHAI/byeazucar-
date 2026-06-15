@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Bye Azúcar | Postres Veganos, Keto y Sin Azúcar en León, Gto.</title>
+<meta name="description" content="Bye Azúcar: postres veganos, sin azúcar, low carb, keto y sin gluten en León, Guanajuato. Disfruta sin culpas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --color-primary:#7a9b6e;
+  --color-secondary:#e7a977;
+  --color-accent:#d4866b;
+  --color-bg:#fbf7f0;
+  --color-text:#3a3530;
+  --color-muted:#8a8079;
+  --color-surface:#ffffff;
+  --color-dark:#3e4a36;
+
+  --font-display:'Fraunces', serif;
+  --font-body:'Karla', sans-serif;
+
+  --space-1:8px;
+  --space-2:16px;
+  --space-3:24px;
+  --space-4:32px;
+  --space-5:40px;
+  --space-8:64px;
+  --space-10:80px;
+
+  --max-width:1120px;
+  --radius:24px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--font-body);
+  color:var(--color-text);
+  background:var(--color-bg);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{text-decoration:none;color:inherit;}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:0 var(--space-3);}
+section{padding:var(--space-8) 0;}
+@media(min-width:1024px){section{padding:var(--space-10) 0;}}
+
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;}
+h2{font-size:2.2rem;color:var(--color-dark);}
+h3{font-size:1.25rem;}
+.eyebrow{
+  display:inline-block;
+  font-family:var(--font-body);
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  color:var(--color-accent);
+  font-size:0.8rem;
+  margin-bottom:var(--space-1);
+}
+
+/* Botones */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-body);
+  font-weight:700;
+  font-size:1rem;
+  padding:16px 32px;
+  border-radius:999px;
+  border:2px solid transparent;
+  cursor:pointer;
+  transition:all 0.2s ease;
+}
+.btn-primary{background:var(--color-primary);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(122,155,110,0.4);}
+.btn-outline{background:transparent;border-color:rgba(255,255,255,0.5);color:#fff;}
+.btn-outline:hover{transform:translateY(-2px);background:rgba(255,255,255,0.12);}
+.btn-dark{background:var(--color-dark);color:#fff;}
+.btn-dark:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(62,74,54,0.35);}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,247,240,0.9);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid #ece4d8;
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+.logo{
+  font-family:var(--font-display);
+  font-size:1.6rem;font-weight:700;
+  color:var(--color-dark);
+}
+.logo span{color:var(--color-accent);}
+.nav-links{display:none;gap:var(--space-4);align-items:center;}
+.nav-links a{color:var(--color-text);font-weight:600;font-size:0.95rem;transition:color 0.2s;}
+.nav-links a:hover{color:var(--color-accent);}
+.nav-cta{display:none;}
+@media(min-width:1024px){
+  .nav-links{display:flex;}
+  .nav-cta{display:inline-flex;}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg, #fbf7f0 0%, #f3e8d8 100%);
+  position:relative;
+  overflow:hidden;
+  padding:var(--space-10) 0;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  right:-160px;top:-100px;
+  width:520px;height:520px;
+  background:radial-gradient(circle, rgba(122,155,110,0.18) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:var(--space-5);
+  align-items:center;
+  position:relative;
+  z-index:1;
+}
+@media(min-width:1024px){
+  .hero-grid{grid-template-columns:1.1fr 1fr;}
+}
+.hero h1{font-size:2.6rem;margin-bottom:var(--space-3);color:var(--color-dark);}
+@media(min-width:768px){.hero h1{font-size:3.4rem;}}
+.hero h1 .highlight{color:var(--color-accent);}
+.hero p{font-size:1.1rem;color:var(--color-muted);max-width:500px;margin-bottom:var(--space-4);}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:var(--space-2);}
+.hero-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(122,155,110,0.25);}
+
+/* Badges fila */
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:var(--space-4);}
+.badge{
+  background:#fff;
+  border:1px solid #ece4d8;
+  border-radius:999px;
+  padding:8px 18px;
+  font-size:0.85rem;
+  font-weight:700;
+  color:var(--color-dark);
+}
+
+/* Proof */
+.proof{background:var(--color-surface);border-bottom:1px solid #f1e9dd;}
+.proof-inner{display:flex;flex-direction:column;gap:var(--space-4);align-items:center;text-align:center;}
+.proof-label{color:var(--color-muted);font-size:0.95rem;letter-spacing:1px;text-transform:uppercase;font-weight:700;}
+.proof-stats{display:grid;grid-template-columns:1fr;gap:var(--space-4);width:100%;}
+@media(min-width:768px){.proof-stats{grid-template-columns:repeat(3,1fr);}}
+.stat{text-align:center;}
+.stat-num{font-family:var(--font-display);font-size:2.6rem;font-weight:700;color:var(--color-primary);}
+.stat-label{color:var(--color-muted);font-size:0.95rem;}
+
+/* Beneficios */
+.benefits{background:var(--color-bg);}
+.section-head{max-width:680px;margin-bottom:var(--space-5);}
+.section-head p{color:var(--color-muted);margin-top:var(--space-1);font-size:1.05rem;}
+.grid-3{display:grid;grid-template-columns:1fr;gap:var(--space-3);}
+@media(min-width:768px){.grid-3{grid-template-columns:repeat(2,1fr);}}
+@media(min-width:1024px){.grid-3{grid-template-columns:repeat(3,1fr);}}
+.card{
+  background:var(--color-surface);
+  border-radius:var(--radius);
+  padding:var(--space-4);
+  border:1px solid #f1e9dd;
+  transition:transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(122,155,110,0.12);}
+.icon-box{
+  width:52px;height:52px;
+  background:linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  border-radius:16px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:var(--space-2);
+}
+.icon-box svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2;}
+.card p{color:var(--color-muted);font-size:0.98rem;margin-top:6px;}
+
+/* Servicios - bento */
+.services{background:var(--color-dark);color:#fff;}
+.services .section-head h2{color:#fff;}
+.services .section-head p{color:#cfd8c8;}
+.bento{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:var(--space-2);
+}
+@media(min-width:768px){
+  .bento{grid-template-columns:repeat(2,1fr);}
+}
+@media(min-width:1024px){
+  .bento{grid-template-columns:repeat(4,1fr);grid-template-rows:auto auto;}
+  .bento .b-lg{grid-column:span 2;grid-row:span 1;}
+}
+.b-card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:var(--radius);
+  padding:var(--space-3);
+  display:flex;flex-direction:column;justify-content:space-between;
+  min-height:160px;
+  transition:transform 0.2s ease, background 0.2s ease;
+}
+.b-card:hover{transform:translateY(-4px);background:rgba(255,255,255,0.1);}
+.b-card h3{color:#fff;font-size:1.2rem;margin-bottom:6px;}
+.b-card p{color:#cfd8c8;font-size:0.92rem;}
+.tag{
+  display:inline-block;
+  margin-top:var(--space-2);
+  font-family:var(--font-body);
+  font-size:0.75rem;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  color:var(--color-secondary);
+  font-weight:700;
+}
+
+/* Testimonios */
+.testimonials{background:var(--color-bg);}
+.t-grid{display:grid;grid-template-columns:1fr;gap:var(--space-3);}
+@media(min-width:1024px){.t-grid{grid-template-columns:repeat(3,1fr);}}
+.t-card{
+  background:var(--color-surface);
+  border-radius:var(--radius);
+  padding:var(--space-4);
+  border:1px solid #f1e9dd;
+  position:relative;
+}
+.t-card::before{
+  content:"\201C";
+  font-family:Georgia, serif;
+  font-size:3.5rem;
+  color:var(--color-secondary);
+  position:absolute;top:8px;left:20px;
+  line-height:1;
+}
+.t-text{margin-top:var(--space-3);color:var(--color-text);font-size:0.98rem;}
+.t-author{margin-top:var(--space-3);display:flex;align-items:center;gap:12px;}
+.t-avatar{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:var(--font-display);font-weight:700;
+}
+.t-name{font-weight:700;font-size:0.95rem;}
+.t-role{color:var(--color-muted);font-size:0.85rem;}
+
+/* FAQ */
+.faq{background:var(--color-surface);}
+.faq-list{max-width:760px;}
+.faq-item{
+  border-bottom:1px solid #f1e9dd;
+}
+.faq-item summary{
+  padding:var(--space-3) 0;
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:1.1rem;
+  cursor:pointer;
+  list-style:none;
+  display:flex;justify-content:space-between;align-items:center;
+  color:var(--color-dark);
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"+";
+  font-size:1.6rem;
+  color:var(--color-accent);
+  transition:transform 0.2s ease;
+  font-family:var(--font-body);
+}
+.faq-item[open] summary::after{transform:rotate(45deg);}
+.faq-item p{padding-bottom:var(--space-3);color:var(--color-muted);}
+
+/* CTA final */
+.cta-final{
+  background:linear-gradient(135deg, var(--color-dark), #2f3829);
+  color:#fff;
+}
+.cta-grid{display:grid;grid-template-columns:1fr;gap:var(--space-5);}
+@media(min-width:1024px){.cta-grid{grid-template-columns:1fr 1fr;align-items:center;}}
+.cta-final h2{color:#fff;}
+.cta-final p{color:#cfd8c8;margin-top:var(--space-2);font-size:1.05rem;}
+.cta-final .contact-info{margin-top:var(--space-4);display:flex;flex-direction:column;gap:10px;font-size:0.98rem;}
+.cta-final .contact-info a{color:var(--color-secondary);font-weight:600;}
+
+.form-card{
+  background:var(--color-surface);
+  border-radius:var(--radius);
+  padding:var(--space-4);
+  color:var(--color-text);
+}
+.form-card h3{margin-bottom:var(--space-2);color:var(--color-dark);}
+.form-group{margin-bottom:var(--space-2);}
+.form-group label{display:block;font-size:0.85rem;font-weight:600;margin-bottom:4px;color:var(--color-muted);}
+.form-group input, .form-group textarea{
+  width:100%;padding:12px 14px;
+  border:1px solid #ece4d8;border-radius:12px;
+  font-family:var(--font-body);font-size:0.95rem;
+  background:var(--color-bg);
+  transition:border-color 0.2s ease;
+}
+.form-group input:focus, .form-group textarea:focus{
+  outline:none;border-color:var(--color-primary);
+}
+.form-card .btn{width:100%;justify-content:center;margin-top:var(--space-1);}
+
+/* Horario */
+.hours-card{
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:var(--radius);
+  padding:var(--space-3) var(--space-4);
+  margin-top:var(--space-3);
+}
+.hours-card h4{font-family:var(--font-display);color:#fff;margin-bottom:8px;font-size:1.05rem;}
+.hours-row{display:flex;justify-content:space-between;color:#cfd8c8;font-size:0.95rem;padding:4px 0;}
+
+/* Footer */
+footer{background:#2f3829;color:#cfd8c8;padding:var(--space-5) 0 var(--space-3);}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:var(--space-4);}
+@media(min-width:768px){.footer-grid{grid-template-columns:2fr 1fr 1fr;}}
+.footer-logo{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:#fff;margin-bottom:8px;}
+.footer-logo span{color:var(--color-secondary);}
+.footer-links h4{color:#fff;font-size:1rem;margin-bottom:var(--space-2);font-family:var(--font-display);}
+.footer-links a{display:block;color:#cfd8c8;margin-bottom:8px;font-size:0.92rem;transition:color 0.2s;}
+.footer-links a:hover{color:var(--color-secondary);}
+.social-icons{display:flex;gap:12px;margin-top:var(--space-2);}
+.social-icons a{
+  width:38px;height:38px;border-radius:50%;
+  background:rgba(255,255,255,0.08);
+  display:flex;align-items:center;justify-content:center;
+  transition:background 0.2s ease;
+}
+.social-icons a:hover{background:var(--color-secondary);}
+.social-icons svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:2;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,0.08);
+  margin-top:var(--space-4);padding-top:var(--space-3);
+  text-align:center;font-size:0.85rem;color:#9aa692;
+}
+
+/* Fade-in */
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease, transform 0.6s ease;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+
+/* WhatsApp float */
+.wa-float{
+  position:fixed;bottom:24px;right:24px;z-index:200;
+  width:58px;height:58px;border-radius:50%;
+  background:#25D366;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 8px 24px rgba(0,0,0,0.25);
+  transition:transform 0.2s ease;
+}
+.wa-float:hover{transform:scale(1.08);}
+.wa-float svg{width:30px;height:30px;fill:#fff;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo">Bye <span>Azúcar</span></a>
+    <nav class="nav-links">
+      <a href="#beneficios">Por qué Bye Azúcar</a>
+      <a href="#postres">Postres</a>
+      <a href="#testimonios">Opiniones</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a href="#contacto" class="btn btn-primary nav-cta">Visítanos</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Postres veganos · Sin azúcar · León, Gto.</span>
+      <h1>Disfruta postres deliciosos <span class="highlight">sin culpa</span> y sin azúcar</h1>
+      <p>En Bye Azúcar creamos postres veganos, sin azúcar, sin harinas refinadas y aptos para dietas keto y low carb, para que disfrutes el sabor sin remordimientos.</p>
+      <div class="badges">
+        <span class="badge">Sin azúcar</span>
+        <span class="badge">Veganos</span>
+        <span class="badge">Keto</span>
+        <span class="badge">Sin gluten</span>
+        <span class="badge">Low carb</span>
+      </div>
+      <div class="hero-ctas">
+        <a href="https://wa.me/524778337429" target="_blank" class="btn btn-primary">Pedir por WhatsApp →</a>
+        <a href="#postres" class="btn btn-dark">Ver postres</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://placehold.co/640x520/7a9b6e/fbf7f0?text=Postres+Bye+Azucar" alt="Postres veganos y sin azúcar de Bye Azúcar">
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="container proof-inner">
+    <span class="proof-label">Visítanos y disfruta sin culpas</span>
+    <div class="proof-stats">
+      <div class="stat fade-in">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Postres sin azúcar añadida</div>
+      </div>
+      <div class="stat fade-in">
+        <div class="stat-num">5</div>
+        <div class="stat-label">Opciones: vegano, keto, sin gluten, low carb y sin harinas refinadas</div>
+      </div>
+      <div class="stat fade-in">
+        <div class="stat-num">6</div>
+        <div class="stat-label">Días a la semana abiertos para ti</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="benefits" id="beneficios">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">¿Por qué Bye Azúcar?</span>
+      <h2>Postres que cuidan de ti, sin sacrificar el sabor</h2>
+      <p>Sabemos lo que es buscar un postre rico que también respete tu estilo de vida. Por eso cada receta está pensada para ti.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 21c-4-4-7-7.5-7-11a7 7 0 1 1 14 0c0 3.5-3 7-7 11z"/><circle cx="12" cy="10" r="2"/></svg></div>
+        <h3>100% sin azúcar añadida</h3>
+        <p>Nuestros postres están elaborados sin azúcar, lo que significa que puedes disfrutarlos sin culpa ni picos de glucosa.</p>
+      </div>
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M12 2c4 5 6 8.5 6 11.5a6 6 0 1 1-12 0C6 10.5 8 7 12 2z"/></svg></div>
+        <h3>Recetas veganas</h3>
+        <p>Todos nuestros postres son veganos, lo que significa que puedes disfrutarlos sin ingredientes de origen animal y con la misma textura cremosa de siempre.</p>
+      </div>
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Keto, low carb y sin gluten</h3>
+        <p>Tenemos opciones bajas en carbohidratos y libres de gluten, lo que significa que puedes elegir el postre que se adapta a tu plan alimenticio.</p>
+      </div>
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/></svg></div>
+        <h3>Sin harinas refinadas</h3>
+        <p>Usamos ingredientes alternativos a las harinas refinadas, lo que significa una digestión más ligera sin perder el sabor que esperas de un buen postre.</p>
+      </div>
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3>Abrimos todos los días</h3>
+        <p>Estamos abiertos de lunes a sábado de 11:00 a 23:00 y domingo de 11:00 a 19:00, lo que significa que siempre tienes un postre saludable cerca cuando se te antoje.</p>
+      </div>
+      <div class="card fade-in">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/><path d="M3 12h12"/></svg></div>
+        <h3>Pedidos fáciles por WhatsApp</h3>
+        <p>Puedes pedir directo por WhatsApp, lo que significa que tu postre favorito está a un mensaje de distancia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="postres">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">Nuestros postres</span>
+      <h2>Sabores que vas a querer repetir</h2>
+      <p>Una variedad pensada para distintos estilos de vida, sin azúcar y con mucho sabor.</p>
+    </div>
+    <div class="bento">
+      <div class="b-card b-lg fade-in">
+        <div>
+          <h3>Pasteles sin azúcar</h3>
+          <p>Pasteles cremosos y esponjosos, elaborados sin azúcar añadida, ideales para celebraciones o para darte un gusto entre semana.</p>
+        </div>
+        <span class="tag">Favorito de la casa</span>
+      </div>
+      <div class="b-card fade-in">
+        <div>
+          <h3>Postres veganos</h3>
+          <p>Opciones 100% libres de ingredientes de origen animal, con la misma textura y sabor de siempre.</p>
+        </div>
+      </div>
+      <div class="b-card fade-in">
+        <div>
+          <h3>Opciones Keto</h3>
+          <p>Postres bajos en carbohidratos pensados para tu estilo de vida cetogénico.</p>
+        </div>
+      </div>
+      <div class="b-card fade-in">
+        <div>
+          <h3>Chips horneadas naturales</h3>
+          <p>Snacks horneados de camote, betabel y papa, una alternativa saludable para picar.</p>
+        </div>
+      </div>
+      <div class="b-card fade-in">
+        <div>
+          <h3>Sin gluten</h3>
+          <p>Postres libres de gluten para que más personas puedan disfrutarlos sin preocupaciones.</p>
+        </div>
+      </div>
+      <div class="b-card b-lg fade-in">
+        <div>
+          <h3>Pedidos especiales y para eventos</h3>
+          <p>¿Tienes un evento o reunión especial? Pregunta por nuestras opciones de pedidos personalizados sin azúcar.</p>
+        </div>
+        <span class="tag">Consultar disponibilidad</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonios">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">Lo que dicen de nosotros</span>
+      <h2>Clientes que ya disfrutan sin culpa</h2>
+      <p>Personas que encontraron en Bye Azúcar el postre que estaban buscando.</p>
+    </div>
+    <div class="t-grid">
+      <div class="t-card fade-in">
+        <p class="t-text">Soy diabética y pensaba que ya no podría disfrutar un pastel de cumpleaños. Pedí uno en Bye Azúcar y no solo no afectó mis niveles de azúcar, también fue el postre que más le gustó a toda mi familia.</p>
+        <div class="t-author">
+          <div class="t-avatar">SG</div>
+          <div>
+            <div class="t-name">Sofía G.</div>
+            <div class="t-role">Clienta frecuente</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-card fade-in">
+        <p class="t-text">Llevo meses con alimentación keto y siempre extrañaba los postres. Las opciones de Bye Azúcar me ayudaron a no sentir que me estaba sacrificando, y el sabor es increíble.</p>
+        <div class="t-author">
+          <div class="t-avatar">MT</div>
+          <div>
+            <div class="t-name">Mauricio T.</div>
+            <div class="t-role">Cliente con dieta keto</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-card fade-in">
+        <p class="t-text">Probé las chips horneadas de camote y betabel para un snack saludable en la oficina y desde entonces son mi antojo de cada semana. Pedimos por WhatsApp y siempre llegan a tiempo.</p>
+        <div class="t-author">
+          <div class="t-avatar">LF</div>
+          <div>
+            <div class="t-name">Lupita F.</div>
+            <div class="t-role">Clienta, pedidos para oficina</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head fade-in">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Antes de pedir</h2>
+    </div>
+    <div class="faq-list fade-in">
+      <details class="faq-item" open>
+        <summary>¿Los postres realmente no contienen azúcar?</summary>
+        <p>Así es, todos nuestros postres están elaborados sin azúcar añadida, usando alternativas que cuidan tu salud sin sacrificar el sabor.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Tienen opciones para dietas keto o low carb?</summary>
+        <p>Sí, contamos con postres bajos en carbohidratos pensados especialmente para quienes siguen un estilo de vida keto o low carb.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Hacen pedidos para eventos o cumpleaños?</summary>
+        <p>Sí, puedes escribirnos por WhatsApp para platicarnos los detalles de tu evento y armar un pedido especial sin azúcar.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuál es su horario de atención?</summary>
+        <p>Atendemos de lunes a sábado de 11:00 a 23:00 horas, y domingo de 11:00 a 19:00 horas.</p>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cómo puedo hacer mi pedido?</summary>
+        <p>Puedes escribirnos directamente por WhatsApp o visitarnos en nuestra ubicación en León, Guanajuato.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final" id="contacto">
+  <div class="container cta-grid">
+    <div class="fade-in">
+      <span class="eyebrow" style="color:var(--color-secondary);">Visítanos o pide a domicilio</span>
+      <h2>Tu próximo postre favorito te está esperando</h2>
+      <p>Escríbenos por WhatsApp para conocer los postres disponibles del día o visítanos directamente.</p>
+      <div class="contact-info">
+        <a href="tel:+524778337429">📞 477 833 7429</a>
+        <a href="https://wa.me/524778337429" target="_blank">💬 Pedir por WhatsApp</a>
+        <a href="mailto:ventas@byeazucar.com">✉️ ventas@byeazucar.com</a>
+      </div>
+      <div class="hours-card">
+        <h4>Horario</h4>
+        <div class="hours-row"><span>Lunes a sábado</span><span>11:00 am – 11:00 pm</span></div>
+        <div class="hours-row"><span>Domingo</span><span>11:00 am – 7:00 pm</span></div>
+      </div>
+    </div>
+    <div class="form-card fade-in">
+      <h3>Haz tu pedido</h3>
+      <form onsubmit="event.preventDefault(); alert('¡Gracias! Nos pondremos en contacto contigo pronto.');">
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" required placeholder="Tu nombre">
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono o WhatsApp</label>
+          <input type="tel" id="telefono" required placeholder="477 000 0000">
+        </div>
+        <div class="form-group">
+          <label for="mensaje">¿Qué postre te antoja?</label>
+          <textarea id="mensaje" rows="3" placeholder="Ej. Pastel sin azúcar para cumpleaños"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Enviar pedido →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo">Bye <span>Azúcar</span></div>
+      <p style="max-width:320px;font-size:0.92rem;">Tienda de postres veganos, sin azúcar y aptos para keto, low carb y sin gluten en León, Guanajuato.</p>
+      <div class="social-icons">
+        <a href="https://www.instagram.com/byeazucar/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=100076206346781" target="_blank" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h4>Navegación</h4>
+      <a href="#inicio">Inicio</a>
+      <a href="#postres">Postres</a>
+      <a href="#testimonios">Opiniones</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="footer-links">
+      <h4>Contacto</h4>
+      <a href="tel:+524778337429">477 833 7429</a>
+      <a href="mailto:ventas@byeazucar.com">ventas@byeazucar.com</a>
+      <a href="#">León, Guanajuato, México</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © <span id="year"></span> Bye Azúcar. Marca Registrada. Todos los derechos reservados.
+  </div>
+</footer>
+
+<a href="https://wa.me/524778337429" class="wa-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.85.5 3.58 1.36 5.06L2 22l5.06-1.32A9.94 9.94 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18c-1.6 0-3.1-.43-4.4-1.18l-.31-.18-3.27.86.87-3.18-.2-.33A7.94 7.94 0 0 1 4 12c0-4.41 3.59-8 8-8s8 3.59 8 8-3.59 8-8 8zm4.4-5.6c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.41-1.33-1.65-.14-.24-.01-.37.11-.49.12-.12.27-.31.4-.47.13-.16.18-.27.27-.45.09-.18.04-.33-.04-.45-.08-.12-.51-1.23-.7-1.69-.18-.43-.37-.37-.51-.38-.13-.01-.28-.01-.43-.01-.15 0-.39.06-.59.27-.2.21-.78.76-.78 1.85s.8 2.15.91 2.3c.11.15 1.56 2.39 3.78 3.25 2.22.86 2.22.57 2.62.53.4-.04 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg>
+</a>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
